@@ -5,7 +5,7 @@
 하드웨어와 가장 가까운 곳에서 동작하는 소프트웨어를 만듭니다.
 
 - **연구**: MLIR 기반 IREE 컴파일러에서 CPU·NPU·GPU 이기종 연산 할당 연구 (GPU Vulkan 포팅)
-- **관심 분야**: 차량용 임베디드 SW, 온디바이스 AI
+- **관심 분야**: 차량용 임베디드 SW
 - **다뤄 본 환경**: C · Python · NVIDIA Jetson · Raspberry Pi · NXP S32K · STM32
 
 ### 대표 프로젝트
